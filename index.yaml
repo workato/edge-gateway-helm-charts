@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  workato-edge-gateway:
+  - apiVersion: v2
+    appVersion: 0.2.40
+    created: "2026-04-02T13:27:35.421181072Z"
+    description: A Helm chart for Workato APIM Edge Gateway
+    digest: 9526a72546e76537d79352ac26b034857b539925d8dc8cbdb4dc090e26021d17
+    name: workato-edge-gateway
+    type: application
+    urls:
+    - https://github.com/workato/edge-gateway-helm-charts/releases/download/workato-edge-gateway-0.1.0/workato-edge-gateway-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-04-02T13:27:35.421187382Z"
